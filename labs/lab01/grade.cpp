@@ -40,7 +40,5 @@ int main() {
     }
 
     while (score != 0);
-    const double PI{3.1415};
-    cout << PI << endl;
     return 0;
 }
