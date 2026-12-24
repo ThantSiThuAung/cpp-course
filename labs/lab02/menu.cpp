@@ -1,9 +1,9 @@
 /*
-    Name: 
+    Name: Thant Si Thu Aung
     Lab No: 2
     Question No: 3
     file: menu.cpp
-    Date: 
+    Date: 24/12/2026
 */
 #include <iostream>
 using namespace std;
@@ -21,23 +21,37 @@ int main() {
     // task 4 Display the menu and get the user's choice, such as in menu.py 
     cout << "Menu:\n";
     cout <<"1.Circle\n2.Rectangle\n3.Triangle\n0.Exit\n";
-    cout << "Enter your choice: ";
-    cin >> choice;
-    switch(choice) {
-        case 0:
-            cout << "Exiting the program." << endl;
-            break;
-        case 1:
-            cout << "Enter the radius of the circle: " << endl;
-            cin >> radius;
-            area = PI * radius * radius;
-            cout << "Area of the circle: " << area << endl;
-        case 2:
-            cout << "Enter the length and width of the rectangle: " << endl;
-            cin >> length >> width;
-            area = length * width;
-            cout << "Area of the rectangle: " << area << endl;
+    
+    do{
+        cout << "Enter your choice: " << endl;
+        cin >> choice;
+        switch(choice) {
+            case 1:
+                cout << "Enter the radius of the circle: " << endl;
+                cin >> radius;
+                area = PI * radius * radius;
+                cout << "The area of the circle with radius " << radius << " is "<< area << endl;
+                break;
+            case 2:
+                cout << "Enter the length and width of the rectangle: " << endl;
+                cin >> length >> width;
+                area = length * width;
+                cout << "The area of the rectangle with length "<<length<< " and width "<< width <<" is " << area << endl;
+                break;
+            case 3: { cout << "Enter the base and height of the triangle: " << endl;
+                cin >> base >> height ;
+                area = 0.5 * base * height;
+                cout << "The area of the triangle with base " << base << " and height " << height << " is " << area << endl;
+                break;
+            }
+            default:
+                cout << "Invalid choice. Please try again." << endl;
+                break;
+
+        }
     }
+    while( choice != 0);
+    cout << "Exiting the program." << endl;
     
     
     return 0;
