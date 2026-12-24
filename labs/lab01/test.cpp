@@ -2,11 +2,11 @@
 using namespace std;
 
 int main(){
-    int test = 0;
-    if (test == 0){
-        cout << "test is 0" << endl;
-    }else {
-        cout << "test is not 0" << endl;
-    }
+    string test;
+    cin >> test;
+    cin.ignore(numeric_limits<streamsize>::max(), '\n');
+    cout << "Hello World!" << endl;
+    getline(cin, test);
+    cout << "You entered: " << test << endl;
     return 0;
 }
